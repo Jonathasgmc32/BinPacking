@@ -1,0 +1,27 @@
+Número de caixas obtido: 22
+Resultado esperado (ótimo): 22
+Capacidade das caixas: 120
+
+Distribuição:
+Caixa 1: [83, 37] (total = 120)
+Caixa 2: [82, 38] (total = 120)
+Caixa 3: [81, 39] (total = 120)
+Caixa 4: [81, 35] (total = 116)
+Caixa 5: [78, 42] (total = 120)
+Caixa 6: [76, 44] (total = 120)
+Caixa 7: [74, 46] (total = 120)
+Caixa 8: [72, 46] (total = 118)
+Caixa 9: [69, 51] (total = 120)
+Caixa 10: [68, 52] (total = 120)
+Caixa 11: [67, 53] (total = 120)
+Caixa 12: [65, 50] (total = 115)
+Caixa 13: [62, 58] (total = 120)
+Caixa 14: [62, 58] (total = 120)
+Caixa 15: [56, 56] (total = 112)
+Caixa 16: [50, 49] (total = 99)
+Caixa 17: [46, 45, 28] (total = 119)
+Caixa 18: [45, 44, 31] (total = 120)
+Caixa 19: [43, 43, 34] (total = 120)
+Caixa 20: [42, 41, 36] (total = 119)
+Caixa 21: [35, 32, 31] (total = 98)
+Caixa 22: [30, 27, 24] (total = 81)
