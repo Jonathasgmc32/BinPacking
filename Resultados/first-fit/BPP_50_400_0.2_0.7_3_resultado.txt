@@ -1,0 +1,30 @@
+Número de caixas obtido: 25
+Resultado esperado (ótimo): 23
+Capacidade das caixas: 400
+
+Distribuição:
+Caixa 1: [280, 113] (total = 393)
+Caixa 2: [274, 126] (total = 400)
+Caixa 3: [264, 134] (total = 398)
+Caixa 4: [263, 137] (total = 400)
+Caixa 5: [262, 137] (total = 399)
+Caixa 6: [262, 134] (total = 396)
+Caixa 7: [261, 131] (total = 392)
+Caixa 8: [260, 129] (total = 389)
+Caixa 9: [249, 125] (total = 374)
+Caixa 10: [249, 123] (total = 372)
+Caixa 11: [248, 123] (total = 371)
+Caixa 12: [239, 109] (total = 348)
+Caixa 13: [237, 108] (total = 345)
+Caixa 14: [237, 101] (total = 338)
+Caixa 15: [236, 95] (total = 331)
+Caixa 16: [232, 166] (total = 398)
+Caixa 17: [232, 95] (total = 327)
+Caixa 18: [230, 94] (total = 324)
+Caixa 19: [217, 177] (total = 394)
+Caixa 20: [203, 197] (total = 400)
+Caixa 21: [200, 194] (total = 394)
+Caixa 22: [192, 191] (total = 383)
+Caixa 23: [191, 191] (total = 382)
+Caixa 24: [189, 187] (total = 376)
+Caixa 25: [86, 81] (total = 167)
