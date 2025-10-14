@@ -3,6 +3,6 @@ Trabalho desenvolvido para a disciplina de Projeto e Análise de Algoritmos e vi
 
 Para acessar o menu e escolher um caso teste é necessário executar:
 
-'''
+```
 python menu.py
-'''
+
