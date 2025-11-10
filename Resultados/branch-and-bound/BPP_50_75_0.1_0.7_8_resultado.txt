@@ -1,0 +1,5 @@
+Número de caixas obtido: 19
+Resultado esperado (ótimo): 19
+Capacidade das caixas: 75
+
+Distribuição:

@@ -1,0 +1,84 @@
+import math, os
+
+def branch_and_bound(caminho_arquivo, nome_arquivo, caixas_num):
+    with open(caminho_arquivo, "r", encoding="utf-8") as f:
+        linhas = [linha.strip() for linha in f.readlines()]
+
+    qtd_pesos = int(linhas[0])
+    size_caixas = int(linhas[1])
+    pesos_objetos = list(map(int, linhas[2:2 + qtd_pesos]))
+
+    # Ordenação decrescente
+    pesos_objetos.sort(reverse=True)
+
+    # Valor ótimo teórico
+    valor_otimo = math.ceil(sum(pesos_objetos) / size_caixas)
+
+    # Melhor limite superior das Heurísticas, passadas por parâmetr
+    global melhor_atual, caixas_listagem, vistos
+    melhor_atual = caixas_num
+    caixas_listagem = []
+    vistos = set()
+
+    branch(pesos_objetos, size_caixas, 0, [])
+
+    pasta_saida = "./Resultados/branch-and-bound"
+    nome_base, _ = os.path.splitext(nome_arquivo)
+    nome_saida = f"{nome_base}_resultado.txt"
+    os.makedirs(pasta_saida, exist_ok=True)
+
+    caminho_arquivo = os.path.join(pasta_saida, nome_saida)
+
+    with open(caminho_arquivo, "w", encoding="utf-8") as f:
+        f.write(f"Número de caixas obtido: {melhor_atual}\n")
+        f.write(f"Resultado esperado (ótimo): {valor_otimo}\n")
+        f.write(f"Capacidade das caixas: {size_caixas}\n\n")
+        f.write("Distribuição:\n")
+        for i, lista in enumerate(caixas_listagem, start=1):
+            f.write(f"Caixa {i}: {lista} (total = {sum(lista)})\n")
+
+    return melhor_atual, valor_otimo, size_caixas, caminho_arquivo, len(caixas_listagem)
+
+
+def branch(param_items, capacity, index, caixas):
+    global melhor_atual, caixas_listagem, vistos
+
+    if index == len(param_items):
+        if len(caixas) < melhor_atual:
+            melhor_atual = len(caixas)
+            caixas_listagem = [list(c) for c in caixas]
+        return
+
+    # Poda por limite inferior
+    espaco_livre = sum(max(0, capacity - sum(b)) for b in caixas)
+    peso_restante = sum(param_items[index:])
+    futuro_minimo = len(caixas) + math.ceil(max(0, peso_restante - espaco_livre) / capacity)
+    if futuro_minimo >= melhor_atual:
+        return
+
+    # Poda por simetria
+    estado = (index, tuple(sorted(capacity - sum(b) for b in caixas)))
+    if estado in vistos:
+        return
+    vistos.add(estado)
+
+    item = param_items[index]
+
+    # Poda por dominância (subconjunto)
+    usados = set()
+    for b in caixas:
+        espaco_restante = capacity - sum(b)
+        if espaco_restante in usados:
+            continue
+        usados.add(espaco_restante)
+
+        if sum(b) + item <= capacity:
+            b.append(item)
+            branch(param_items, capacity, index + 1, caixas)
+            b.pop()
+
+    # Possibilidade de nova caixa, se ainda for abaixo do melhor resultado atual
+    if len(caixas) + 1 < melhor_atual:
+        caixas.append([item])
+        branch(param_items, capacity, index + 1, caixas)
+        caixas.pop()
