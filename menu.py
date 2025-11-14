@@ -5,7 +5,7 @@ from branch__bound_bin import branch_and_bound
 
 def escolher_arquivo():
     #pasta = "./Randomly_Generated"
-    pasta = "./Testes_Selecionados/Grupo-50-50"
+    pasta = "./Testes_Selecionados/"
     arquivos = sorted([arq for arq in os.listdir(pasta) if arq.endswith(".txt")])
 
     print("\n=== ESCOLHER CASO DE TESTE ===")
@@ -47,12 +47,12 @@ def executar_algoritmo(caminho, nome):
     if opcao in {"4"}:
         caixas, otimo, cap, pesos, listas, saida = first_fit(caminho, nome)
         caixas3, otimo3, cap3, pesos3, listas3, saida3 = best_fit(caminho, nome)
-        caixas2, otimo2, cap2, saida2, qtd_result = branch_and_bound(caminho, nome, min(caixas, caixas3))
+        caixas2, otimo2, cap2, saida2, qtd_result = branch_and_bound(caminho, nome, listas, listas3)
         if qtd_result > 0:
             print(f"\n[Branch and Bound] Resultado salvo em: {saida2}")
             print(f"Caixas usadas: {caixas2} | Ótimo: {otimo2} | Capacidade: {cap2}")
         else:
-            print("Branch and Bound não encontrou um resultado melhor que as heuristicas")
+            print("Branch and Bound não encontrou um resultado melhor que as heuristicas (limite Superior)")
             print("Exibindo Resultado das Heuristicas:")
             print(f"\n[Best Fit] Resultado salvo em: {saida3}")
             print(f"Caixas usadas: {caixas3} | Ótimo: {otimo3} | Capacidade: {cap3}")
