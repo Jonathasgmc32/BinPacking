@@ -4,31 +4,31 @@ Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0476190476190477
 Taxa de afastamento (média soluções): 1.0476190476190477
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 1000
-Tempo de execução: 9.88346266746521
-Tempo médio de cada operação: 0.09883360147476196
+Tempo de execução: 5.283082008361816
+Tempo médio de cada operação: 0.05282976865768432
 Distribuição da melhor solução encontrada:
-Caixa 1: [695, 302] (total = 997)
-Caixa 2: [229, 691] (total = 920)
-Caixa 3: [682, 222] (total = 904)
-Caixa 4: [322, 673] (total = 995)
-Caixa 5: [672, 328] (total = 1000)
-Caixa 6: [670, 330] (total = 1000)
-Caixa 7: [147, 651, 114] (total = 912)
-Caixa 8: [621, 379] (total = 1000)
-Caixa 9: [378, 560] (total = 938)
-Caixa 10: [598, 402] (total = 1000)
-Caixa 11: [589, 409] (total = 998)
-Caixa 12: [414, 574] (total = 988)
-Caixa 13: [413, 569] (total = 982)
-Caixa 14: [406, 480] (total = 886)
-Caixa 15: [402, 555] (total = 957)
-Caixa 16: [554, 206, 207] (total = 967)
-Caixa 17: [498, 502] (total = 1000)
-Caixa 18: [477, 501] (total = 978)
-Caixa 19: [193, 145, 157, 183, 175] (total = 853)
-Caixa 20: [125, 132, 620] (total = 877)
-Caixa 21: [370, 520] (total = 890)
-Caixa 22: [624, 228] (total = 852)
+Caixa 1: [569, 125, 207] (total = 901)
+Caixa 2: [554, 175, 206] (total = 935)
+Caixa 3: [691, 302] (total = 993)
+Caixa 4: [624, 370] (total = 994)
+Caixa 5: [498, 409] (total = 907)
+Caixa 6: [413, 502] (total = 915)
+Caixa 7: [670, 330] (total = 1000)
+Caixa 8: [560, 406] (total = 966)
+Caixa 9: [620, 378] (total = 998)
+Caixa 10: [682, 228] (total = 910)
+Caixa 11: [520, 480] (total = 1000)
+Caixa 12: [598, 402] (total = 1000)
+Caixa 13: [147, 145, 193, 183, 132, 114] (total = 914)
+Caixa 14: [672, 222] (total = 894)
+Caixa 15: [555, 402] (total = 957)
+Caixa 16: [574, 414] (total = 988)
+Caixa 17: [651, 322] (total = 973)
+Caixa 18: [695, 229] (total = 924)
+Caixa 19: [589, 328] (total = 917)
+Caixa 20: [501, 477] (total = 978)
+Caixa 21: [621, 379] (total = 1000)
+Caixa 22: [673, 157] (total = 830)

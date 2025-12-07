@@ -2,8 +2,26 @@ import random, math, os
 
 def gerar_vizinho(solucao_atual, capacidade):
     vizinho = [list(b) for b in solucao_atual] 
+    bin_escolhida_idx = random.randrange(len(vizinho))
+    bin_escolhida = vizinho[bin_escolhida_idx]
+    vizinho.pop(bin_escolhida_idx)
+    size_for = len(bin_escolhida)
 
-    bin_origem_idx = random.randrange(len(vizinho))
+    for i in range(size_for):
+        candidatas_add = []
+        for j, box in enumerate(vizinho):
+            if (capacidade - sum(box)) >= bin_escolhida[i]:
+                candidatas_add.append(j)
+        if len(candidatas_add) > 0:
+            idx_add = candidatas_add[random.randrange(len(candidatas_add))]
+            vizinho[idx_add].append(bin_escolhida[i])
+            bin_escolhida[i] = 0
+    restantes = [item for item in bin_escolhida if item != 0]
+    if len(restantes) > 0:
+        vizinho.append(restantes)
+    return vizinho
+
+    '''bin_origem_idx = random.randrange(len(vizinho))
     bin_origem = vizinho[bin_origem_idx]
     
     if not bin_origem:
@@ -30,21 +48,27 @@ def gerar_vizinho(solucao_atual, capacidade):
             
     vizinho.append([item])
     return vizinho
+    '''
 
-def calcular_custo(bins, capacidade):
-    
+def calcular_custo(bins, capacidade, qtd_caixas_heuris):
+    max_caixas = qtd_caixas_heuris
+    pesoQC = 0.7
+    pesoDesp = 0.3
     num_bins = len(bins)
-    custo_desperdicio = 0
+    capacMax = capacidade * num_bins
+
+    
+    desperdicio_total = 0
     
     for bin_atual in bins:
         espaco_utilizado = sum(bin_atual)
         desperdicio = capacidade - espaco_utilizado
         
-        custo_desperdicio += desperdicio ** 2 
+        desperdicio_total += desperdicio
         
-    custo_total = num_bins * 1000 + custo_desperdicio
-    
-    return custo_total
+    custo_tamanho = pesoQC * (num_bins/max_caixas)
+    custo_desperdicio = pesoDesp * (desperdicio_total/capacMax)
+    return custo_tamanho + custo_desperdicio
 
 def simulated_annealing(result_heuris, caminho_arquivo, nome_arquivo, T_inicial=10000, T_final=1, fator_resfriamento=0.999):
     
@@ -56,9 +80,10 @@ def simulated_annealing(result_heuris, caminho_arquivo, nome_arquivo, T_inicial=
     pesos_objetos = list(map(int, linhas[2:2 + qtd_pesos]))
 
     valor_otimo = math.ceil(sum(pesos_objetos) / size_caixas)
+    qtd_caixas_heuris = len(result_heuris)
 
     solucao_atual = result_heuris
-    custo_atual = calcular_custo(solucao_atual, size_caixas)
+    custo_atual = calcular_custo(solucao_atual, size_caixas, qtd_caixas_heuris)
     
     melhor_solucao = solucao_atual
     melhor_custo = custo_atual
@@ -67,7 +92,7 @@ def simulated_annealing(result_heuris, caminho_arquivo, nome_arquivo, T_inicial=
 
     while T > T_final:
         vizinho = gerar_vizinho(solucao_atual, size_caixas)
-        custo_vizinho = calcular_custo(vizinho, size_caixas)
+        custo_vizinho = calcular_custo(vizinho, size_caixas, qtd_caixas_heuris)
         
         delta_custo = custo_vizinho - custo_atual
         
