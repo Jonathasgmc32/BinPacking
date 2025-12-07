@@ -1,0 +1,40 @@
+Melhor número de caixas obtido: 28
+Média do número de caixas obtido: 28.0
+Resultado esperado (ótimo): 26
+Taxa de afastamento (melhor solução): 1.0769230769230769
+Taxa de afastamento (média soluções): 1.0769230769230769
+Quantidade de ótimas (teóricas) encontradas: 0
+Quantidade de ótimas (heurística) encontradas: 100
+Quantidade encontrada do melhor resultado obtido: 100
+Capacidade das caixas: 50
+Tempo de execução: 10.68378496170044
+Tempo médio de cada operação: 0.10683675765991212
+Distribuição da melhor solução encontrada:
+Caixa 1: [40] (total = 40)
+Caixa 2: [40] (total = 40)
+Caixa 3: [38, 12] (total = 50)
+Caixa 4: [38] (total = 38)
+Caixa 5: [37] (total = 37)
+Caixa 6: [37] (total = 37)
+Caixa 7: [35, 15] (total = 50)
+Caixa 8: [33, 17] (total = 50)
+Caixa 9: [33, 17] (total = 50)
+Caixa 10: [32, 18] (total = 50)
+Caixa 11: [32, 18] (total = 50)
+Caixa 12: [32, 16] (total = 48)
+Caixa 13: [31, 19] (total = 50)
+Caixa 14: [31, 16] (total = 47)
+Caixa 15: [31, 15] (total = 46)
+Caixa 16: [31, 14] (total = 45)
+Caixa 17: [30, 20] (total = 50)
+Caixa 18: [30, 20] (total = 50)
+Caixa 19: [29, 21] (total = 50)
+Caixa 20: [29, 21] (total = 50)
+Caixa 21: [29, 21] (total = 50)
+Caixa 22: [29, 14] (total = 43)
+Caixa 23: [28, 22] (total = 50)
+Caixa 24: [28, 22] (total = 50)
+Caixa 25: [27, 23] (total = 50)
+Caixa 26: [25, 12] (total = 37)
+Caixa 27: [25, 25] (total = 50)
+Caixa 28: [39] (total = 39)

@@ -1,0 +1,32 @@
+Melhor número de caixas obtido: 20
+Média do número de caixas obtido: 20.0
+Resultado esperado (ótimo): 20
+Taxa de afastamento (melhor solução): 1.0
+Taxa de afastamento (média soluções): 1.0
+Quantidade de ótimas (teóricas) encontradas: 100
+Quantidade de ótimas (heurística) encontradas: 100
+Quantidade encontrada do melhor resultado obtido: 100
+Capacidade das caixas: 125
+Tempo de execução: 8.13044786453247
+Tempo médio de cada operação: 0.08130364894866943
+Distribuição da melhor solução encontrada:
+Caixa 1: [37, 87] (total = 124)
+Caixa 2: [87, 33] (total = 120)
+Caixa 3: [85, 40] (total = 125)
+Caixa 4: [85, 40] (total = 125)
+Caixa 5: [41, 83] (total = 124)
+Caixa 6: [80, 45] (total = 125)
+Caixa 7: [79, 46] (total = 125)
+Caixa 8: [78, 45] (total = 123)
+Caixa 9: [76, 48] (total = 124)
+Caixa 10: [75, 48] (total = 123)
+Caixa 11: [74, 51] (total = 125)
+Caixa 12: [72, 53] (total = 125)
+Caixa 13: [72, 52] (total = 124)
+Caixa 14: [71, 41] (total = 112)
+Caixa 15: [67, 58] (total = 125)
+Caixa 16: [67, 56] (total = 123)
+Caixa 17: [65, 59] (total = 124)
+Caixa 18: [32, 31, 30, 27] (total = 120)
+Caixa 19: [27, 25, 24, 22, 20] (total = 118)
+Caixa 20: [20, 18, 17, 15, 15, 14, 12] (total = 111)

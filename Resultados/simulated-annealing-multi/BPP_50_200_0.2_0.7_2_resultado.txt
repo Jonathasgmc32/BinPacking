@@ -1,0 +1,36 @@
+Melhor número de caixas obtido: 24
+Média do número de caixas obtido: 24.07
+Resultado esperado (ótimo): 23
+Taxa de afastamento (melhor solução): 1.0434782608695652
+Taxa de afastamento (média soluções): 1.046521739130435
+Quantidade de ótimas (teóricas) encontradas: 0
+Quantidade de ótimas (heurística) encontradas: 93
+Quantidade encontrada do melhor resultado obtido: 93
+Capacidade das caixas: 200
+Tempo de execução: 9.231759786605835
+Tempo médio de cada operação: 0.09231649160385132
+Distribuição da melhor solução encontrada:
+Caixa 1: [94, 103] (total = 197)
+Caixa 2: [99, 75] (total = 174)
+Caixa 3: [99, 98] (total = 197)
+Caixa 4: [93, 43, 47] (total = 183)
+Caixa 5: [46, 47, 88] (total = 181)
+Caixa 6: [78, 97] (total = 175)
+Caixa 7: [95, 84] (total = 179)
+Caixa 8: [75, 111] (total = 186)
+Caixa 9: [135, 50] (total = 185)
+Caixa 10: [121, 71] (total = 192)
+Caixa 11: [90, 99] (total = 189)
+Caixa 12: [140, 54] (total = 194)
+Caixa 13: [107, 91] (total = 198)
+Caixa 14: [121, 67] (total = 188)
+Caixa 15: [90, 99] (total = 189)
+Caixa 16: [73, 124] (total = 197)
+Caixa 17: [73, 126] (total = 199)
+Caixa 18: [53, 139] (total = 192)
+Caixa 19: [126, 58] (total = 184)
+Caixa 20: [123, 43] (total = 166)
+Caixa 21: [132, 66] (total = 198)
+Caixa 22: [63, 130] (total = 193)
+Caixa 23: [136, 49] (total = 185)
+Caixa 24: [110, 72] (total = 182)

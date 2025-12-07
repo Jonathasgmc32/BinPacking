@@ -2,6 +2,9 @@ import os
 from best_fit import best_fit
 from first_fit import first_fit
 from branch__bound_bin import branch_and_bound
+from sim_annealing import simulated_annealing
+from sim_annealing_multi import simulated_annealing_multi
+
 
 def escolher_arquivo():
     #pasta = "./Randomly_Generated"
@@ -28,10 +31,12 @@ def executar_algoritmo(caminho, nome):
     print("1. Best Fit")
     print("2. First Fit")
     print("3. Best Fit e First Fit")
-    print("4. (NOVO) Branch and Bound")
+    print("4. Branch and Bound")
+    print("5. (NOVO) Simulated Annealing")
+    print("6. (NOVO) Simulated Annealing 100x")
 
     opcao = input("Escolha: ").strip()
-    if opcao not in {"1", "2", "3", "4"}:
+    if opcao not in {"1", "2", "3", "4", "5", "6"}:
         print("Opção inválida.")
         return
 
@@ -58,6 +63,18 @@ def executar_algoritmo(caminho, nome):
             print(f"Caixas usadas: {caixas3} | Ótimo: {otimo3} | Capacidade: {cap3}")
             print(f"\n[First Fit] Resultado salvo em: {saida}")
             print(f"Caixas usadas: {caixas} | Ótimo: {otimo} | Capacidade: {cap}")
+    if opcao in {"5"}:
+        caixas, otimo, cap, pesos, listas, saida = best_fit(caminho, nome)
+        saida2, caixas2, otimo2, cap2 = simulated_annealing(listas, caminho, nome)
+        print(f"\n[Simulated Annealing] Resultado salvo em: {saida2}")
+        print(f"Caixas usadas: {caixas2} | Ótimo: {otimo2} | Capacidade: {cap2}")
+    if opcao in {"6"}:
+        caixas, otimo, cap, pesos, listas, saida = best_fit(caminho, nome)
+        saida2, caixas2, otimo2, cap2, t1, t2 = simulated_annealing_multi(listas, caminho, nome)
+        print(f"\n[Simulated Annealing] Resultado salvo em: {saida2}")
+        print(f"Caixas usadas: {caixas2} | Ótimo: {otimo2} | Capacidade: {cap2}")
+        print(f"Tempo Total: {t2} | Tempo médio: {t1} | Quantidade de execuções: {100}")
+
 
 
 

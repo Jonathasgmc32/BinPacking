@@ -1,0 +1,37 @@
+Melhor número de caixas obtido: 25
+Média do número de caixas obtido: 25.16
+Resultado esperado (ótimo): 24
+Taxa de afastamento (melhor solução): 1.0416666666666667
+Taxa de afastamento (média soluções): 1.0483333333333333
+Quantidade de ótimas (teóricas) encontradas: 0
+Quantidade de ótimas (heurística) encontradas: 84
+Quantidade encontrada do melhor resultado obtido: 84
+Capacidade das caixas: 100
+Tempo de execução: 9.19312834739685
+Tempo médio de cada operação: 0.09193023920059204
+Distribuição da melhor solução encontrada:
+Caixa 1: [77] (total = 77)
+Caixa 2: [24, 76] (total = 100)
+Caixa 3: [72, 15] (total = 87)
+Caixa 4: [59, 29, 11] (total = 99)
+Caixa 5: [69, 31] (total = 100)
+Caixa 6: [68, 31] (total = 99)
+Caixa 7: [67, 15] (total = 82)
+Caixa 8: [62, 38] (total = 100)
+Caixa 9: [61, 37] (total = 98)
+Caixa 10: [60, 36] (total = 96)
+Caixa 11: [48, 50] (total = 98)
+Caixa 12: [57, 43] (total = 100)
+Caixa 13: [52, 48] (total = 100)
+Caixa 14: [51, 46] (total = 97)
+Caixa 15: [50, 50] (total = 100)
+Caixa 16: [45, 45, 10] (total = 100)
+Caixa 17: [45, 43] (total = 88)
+Caixa 18: [43, 52] (total = 95)
+Caixa 19: [18, 18, 50] (total = 86)
+Caixa 20: [70] (total = 70)
+Caixa 21: [59, 34] (total = 93)
+Caixa 22: [65, 34] (total = 99)
+Caixa 23: [76, 12] (total = 88)
+Caixa 24: [65, 19] (total = 84)
+Caixa 25: [80] (total = 80)

@@ -1,0 +1,40 @@
+Melhor número de caixas obtido: 28
+Média do número de caixas obtido: 28.0
+Resultado esperado (ótimo): 26
+Taxa de afastamento (melhor solução): 1.0769230769230769
+Taxa de afastamento (média soluções): 1.0769230769230769
+Quantidade de ótimas (teóricas) encontradas: 0
+Quantidade de ótimas (heurística) encontradas: 100
+Quantidade encontrada do melhor resultado obtido: 100
+Capacidade das caixas: 750
+Tempo de execução: 10.716723203659058
+Tempo médio de cada operação: 0.10716609239578247
+Distribuição da melhor solução encontrada:
+Caixa 1: [495, 224] (total = 719)
+Caixa 2: [263, 485] (total = 748)
+Caixa 3: [260, 481] (total = 741)
+Caixa 4: [451, 282] (total = 733)
+Caixa 5: [450, 300] (total = 750)
+Caixa 6: [306, 444] (total = 750)
+Caixa 7: [317, 433] (total = 750)
+Caixa 8: [430, 318] (total = 748)
+Caixa 9: [428, 308] (total = 736)
+Caixa 10: [422, 305] (total = 727)
+Caixa 11: [402, 334] (total = 736)
+Caixa 12: [334, 396] (total = 730)
+Caixa 13: [371, 361] (total = 732)
+Caixa 14: [332, 356] (total = 688)
+Caixa 15: [276, 170, 257] (total = 703)
+Caixa 16: [523, 210] (total = 733)
+Caixa 17: [510, 215] (total = 725)
+Caixa 18: [538] (total = 538)
+Caixa 19: [535, 190] (total = 725)
+Caixa 20: [207, 531] (total = 738)
+Caixa 21: [551] (total = 551)
+Caixa 22: [534, 171] (total = 705)
+Caixa 23: [538, 164] (total = 702)
+Caixa 24: [538] (total = 538)
+Caixa 25: [575] (total = 575)
+Caixa 26: [581] (total = 581)
+Caixa 27: [561] (total = 561)
+Caixa 28: [587] (total = 587)

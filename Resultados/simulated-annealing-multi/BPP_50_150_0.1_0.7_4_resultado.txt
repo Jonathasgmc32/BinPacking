@@ -1,0 +1,35 @@
+Melhor número de caixas obtido: 23
+Média do número de caixas obtido: 23.31
+Resultado esperado (ótimo): 22
+Taxa de afastamento (melhor solução): 1.0454545454545454
+Taxa de afastamento (média soluções): 1.0595454545454546
+Quantidade de ótimas (teóricas) encontradas: 0
+Quantidade de ótimas (heurística) encontradas: 69
+Quantidade encontrada do melhor resultado obtido: 69
+Capacidade das caixas: 150
+Tempo de execução: 8.636197566986084
+Tempo médio de cada operação: 0.08636090040206909
+Distribuição da melhor solução encontrada:
+Caixa 1: [93, 52] (total = 145)
+Caixa 2: [87, 61] (total = 148)
+Caixa 3: [95, 33] (total = 128)
+Caixa 4: [67, 31, 47] (total = 145)
+Caixa 5: [76, 69] (total = 145)
+Caixa 6: [78, 29, 35] (total = 142)
+Caixa 7: [82, 33, 22] (total = 137)
+Caixa 8: [82, 43] (total = 125)
+Caixa 9: [72, 75] (total = 147)
+Caixa 10: [94, 45] (total = 139)
+Caixa 11: [17, 103] (total = 120)
+Caixa 12: [98, 37] (total = 135)
+Caixa 13: [43, 22, 81] (total = 146)
+Caixa 14: [52, 97] (total = 149)
+Caixa 15: [92, 23] (total = 115)
+Caixa 16: [70, 77] (total = 147)
+Caixa 17: [103, 37] (total = 140)
+Caixa 18: [98, 40] (total = 138)
+Caixa 19: [81, 66] (total = 147)
+Caixa 20: [97, 43] (total = 140)
+Caixa 21: [103, 42] (total = 145)
+Caixa 22: [63, 85] (total = 148)
+Caixa 23: [40, 92] (total = 132)
