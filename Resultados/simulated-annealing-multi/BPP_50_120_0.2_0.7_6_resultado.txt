@@ -3,32 +3,32 @@ Média do número de caixas obtido: 22.0
 Resultado esperado (ótimo): 22
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 120
-Tempo de execução: 8.59835433959961
-Tempo médio de cada operação: 0.08598261594772338
+Tempo de execução: 4.816888809204102
+Tempo médio de cada operação: 0.0963370132446289
 Distribuição da melhor solução encontrada:
 Caixa 1: [84, 34] (total = 118)
-Caixa 2: [84, 32] (total = 116)
-Caixa 3: [76, 40] (total = 116)
-Caixa 4: [74, 42] (total = 116)
-Caixa 5: [73, 42] (total = 115)
-Caixa 6: [41, 65] (total = 106)
-Caixa 7: [69, 51] (total = 120)
-Caixa 8: [68, 52] (total = 120)
-Caixa 9: [66, 53] (total = 119)
-Caixa 10: [66, 53] (total = 119)
-Caixa 11: [55, 64] (total = 119)
-Caixa 12: [50, 58] (total = 108)
-Caixa 13: [63, 49] (total = 112)
-Caixa 14: [62, 58] (total = 120)
-Caixa 15: [59, 58] (total = 117)
-Caixa 16: [40, 40, 37] (total = 117)
-Caixa 17: [37, 32, 31] (total = 100)
-Caixa 18: [31, 31, 30, 28] (total = 120)
-Caixa 19: [28, 27, 27, 25] (total = 107)
-Caixa 20: [34, 84] (total = 118)
-Caixa 21: [73, 44] (total = 117)
-Caixa 22: [41, 79] (total = 120)
+Caixa 2: [84, 34] (total = 118)
+Caixa 3: [84, 32] (total = 116)
+Caixa 4: [79, 41] (total = 120)
+Caixa 5: [76, 44] (total = 120)
+Caixa 6: [74, 42] (total = 116)
+Caixa 7: [73, 42] (total = 115)
+Caixa 8: [73, 41] (total = 114)
+Caixa 9: [69, 51] (total = 120)
+Caixa 10: [68, 52] (total = 120)
+Caixa 11: [66, 53] (total = 119)
+Caixa 12: [66, 53] (total = 119)
+Caixa 13: [65, 55] (total = 120)
+Caixa 14: [64, 50] (total = 114)
+Caixa 15: [63, 49] (total = 112)
+Caixa 16: [62, 58] (total = 120)
+Caixa 17: [59, 58] (total = 117)
+Caixa 18: [58, 40] (total = 98)
+Caixa 19: [40, 40, 37] (total = 117)
+Caixa 20: [37, 32, 31] (total = 100)
+Caixa 21: [31, 31, 30, 28] (total = 120)
+Caixa 22: [28, 27, 27, 25] (total = 107)

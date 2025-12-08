@@ -3,31 +3,31 @@ Média do número de caixas obtido: 21.0
 Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 1000
-Tempo de execução: 9.014842748641968
-Tempo médio de cada operação: 0.09014740705490112
+Tempo de execução: 4.736368656158447
+Tempo médio de cada operação: 0.09472675800323486
 Distribuição da melhor solução encontrada:
 Caixa 1: [696, 304] (total = 1000)
-Caixa 2: [310, 689] (total = 999)
+Caixa 2: [689, 310] (total = 999)
 Caixa 3: [682, 308] (total = 990)
 Caixa 4: [632, 365] (total = 997)
 Caixa 5: [630, 361] (total = 991)
-Caixa 6: [376, 607] (total = 983)
+Caixa 6: [607, 376] (total = 983)
 Caixa 7: [585, 412] (total = 997)
 Caixa 8: [580, 417] (total = 997)
-Caixa 9: [411, 578] (total = 989)
-Caixa 10: [427, 573] (total = 1000)
-Caixa 11: [425, 536] (total = 961)
-Caixa 12: [481, 513] (total = 994)
-Caixa 13: [423, 511] (total = 934)
-Caixa 14: [411, 492] (total = 903)
-Caixa 15: [361, 395, 220] (total = 976)
-Caixa 16: [357, 355, 232] (total = 944)
-Caixa 17: [354, 352, 287] (total = 993)
-Caixa 18: [339, 316, 345] (total = 1000)
+Caixa 9: [578, 411] (total = 989)
+Caixa 10: [573, 427] (total = 1000)
+Caixa 11: [536, 425] (total = 961)
+Caixa 12: [513, 481] (total = 994)
+Caixa 13: [511, 423] (total = 934)
+Caixa 14: [492, 411] (total = 903)
+Caixa 15: [395, 361, 232] (total = 988)
+Caixa 16: [357, 355, 287] (total = 999)
+Caixa 17: [354, 352, 290] (total = 996)
+Caixa 18: [345, 339, 316] (total = 1000)
 Caixa 19: [327, 324, 265] (total = 916)
-Caixa 20: [263, 257, 264] (total = 784)
-Caixa 21: [290, 256, 225, 209] (total = 980)
+Caixa 20: [264, 263, 257, 209] (total = 993)
+Caixa 21: [256, 225, 220] (total = 701)

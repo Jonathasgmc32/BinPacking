@@ -4,37 +4,37 @@ Resultado esperado (ótimo): 26
 Taxa de afastamento (melhor solução): 1.0769230769230769
 Taxa de afastamento (média soluções): 1.0769230769230769
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 750
-Tempo de execução: 10.765238285064697
-Tempo médio de cada operação: 0.10765136003494263
+Tempo de execução: 5.542237997055054
+Tempo médio de cada operação: 0.11084402084350586
 Distribuição da melhor solução encontrada:
-Caixa 1: [517, 231] (total = 748)
-Caixa 2: [225, 509] (total = 734)
-Caixa 3: [492, 161] (total = 653)
-Caixa 4: [492, 250] (total = 742)
-Caixa 5: [491, 244] (total = 735)
-Caixa 6: [475, 272] (total = 747)
-Caixa 7: [453, 284] (total = 737)
-Caixa 8: [268, 453] (total = 721)
-Caixa 9: [363, 311] (total = 674)
-Caixa 10: [323, 409] (total = 732)
-Caixa 11: [298, 387] (total = 685)
-Caixa 12: [365, 378] (total = 743)
-Caixa 13: [342, 376] (total = 718)
-Caixa 14: [315, 323] (total = 638)
-Caixa 15: [311, 315] (total = 626)
-Caixa 16: [308, 301] (total = 609)
-Caixa 17: [437, 299] (total = 736)
-Caixa 18: [452, 251] (total = 703)
-Caixa 19: [208, 507] (total = 715)
-Caixa 20: [188, 485] (total = 673)
-Caixa 21: [560] (total = 560)
-Caixa 22: [565] (total = 565)
-Caixa 23: [526, 152] (total = 678)
-Caixa 24: [586] (total = 586)
-Caixa 25: [540] (total = 540)
-Caixa 26: [588] (total = 588)
-Caixa 27: [527, 173] (total = 700)
-Caixa 28: [597] (total = 597)
+Caixa 1: [597, 152] (total = 749)
+Caixa 2: [588, 161] (total = 749)
+Caixa 3: [586] (total = 586)
+Caixa 4: [565, 173] (total = 738)
+Caixa 5: [560, 188] (total = 748)
+Caixa 6: [540, 208] (total = 748)
+Caixa 7: [527] (total = 527)
+Caixa 8: [526] (total = 526)
+Caixa 9: [517, 231] (total = 748)
+Caixa 10: [509, 225] (total = 734)
+Caixa 11: [507] (total = 507)
+Caixa 12: [492, 251] (total = 743)
+Caixa 13: [492, 250] (total = 742)
+Caixa 14: [491, 244] (total = 735)
+Caixa 15: [485] (total = 485)
+Caixa 16: [475, 272] (total = 747)
+Caixa 17: [453, 284] (total = 737)
+Caixa 18: [453, 268] (total = 721)
+Caixa 19: [452, 298] (total = 750)
+Caixa 20: [437, 311] (total = 748)
+Caixa 21: [409, 323] (total = 732)
+Caixa 22: [387, 363] (total = 750)
+Caixa 23: [378, 365] (total = 743)
+Caixa 24: [376, 342] (total = 718)
+Caixa 25: [323, 315] (total = 638)
+Caixa 26: [315, 311] (total = 626)
+Caixa 27: [308, 301] (total = 609)
+Caixa 28: [299] (total = 299)

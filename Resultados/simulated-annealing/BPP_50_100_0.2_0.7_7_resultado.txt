@@ -4,7 +4,7 @@ Capacidade das caixas: 100
 
 Distribuição:
 Caixa 1: [70, 29] (total = 99)
-Caixa 2: [70] (total = 70)
+Caixa 2: [70, 27] (total = 97)
 Caixa 3: [69, 31] (total = 100)
 Caixa 4: [69, 31] (total = 100)
 Caixa 5: [68, 26] (total = 94)
@@ -17,7 +17,7 @@ Caixa 11: [65, 20] (total = 85)
 Caixa 12: [64] (total = 64)
 Caixa 13: [62, 38] (total = 100)
 Caixa 14: [60, 37] (total = 97)
-Caixa 15: [60, 27] (total = 87)
+Caixa 15: [60] (total = 60)
 Caixa 16: [59, 41] (total = 100)
 Caixa 17: [56, 44] (total = 100)
 Caixa 18: [56, 43] (total = 99)

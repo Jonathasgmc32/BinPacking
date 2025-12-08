@@ -3,32 +3,32 @@ Média do número de caixas obtido: 22.0
 Resultado esperado (ótimo): 22
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 120
-Tempo de execução: 8.866503715515137
-Tempo médio de cada operação: 0.08866398811340331
+Tempo de execução: 4.830183744430542
+Tempo médio de cada operação: 0.09660289764404296
 Distribuição da melhor solução encontrada:
 Caixa 1: [84, 36] (total = 120)
 Caixa 2: [84, 33] (total = 117)
-Caixa 3: [82, 31] (total = 113)
-Caixa 4: [81, 20] (total = 101)
+Caixa 3: [82, 37] (total = 119)
+Caixa 4: [81, 31] (total = 112)
 Caixa 5: [80, 29] (total = 109)
 Caixa 6: [80, 25, 14] (total = 119)
 Caixa 7: [77, 25, 17] (total = 119)
-Caixa 8: [75, 24] (total = 99)
-Caixa 9: [48, 72] (total = 120)
-Caixa 10: [67, 53] (total = 120)
-Caixa 11: [66, 52] (total = 118)
-Caixa 12: [64, 56] (total = 120)
-Caixa 13: [63, 55] (total = 118)
-Caixa 14: [61, 58] (total = 119)
-Caixa 15: [58, 55] (total = 113)
-Caixa 16: [51, 51, 12] (total = 114)
-Caixa 17: [50, 51] (total = 101)
-Caixa 18: [49, 20, 50] (total = 119)
-Caixa 19: [47, 47, 25] (total = 119)
-Caixa 20: [46, 23, 47] (total = 116)
-Caixa 21: [72, 37] (total = 109)
-Caixa 22: [73, 47] (total = 120)
+Caixa 8: [75, 24, 20] (total = 119)
+Caixa 9: [73, 47] (total = 120)
+Caixa 10: [72, 48] (total = 120)
+Caixa 11: [72, 47] (total = 119)
+Caixa 12: [67, 53] (total = 120)
+Caixa 13: [66, 52] (total = 118)
+Caixa 14: [64, 56] (total = 120)
+Caixa 15: [63, 55] (total = 118)
+Caixa 16: [61, 58] (total = 119)
+Caixa 17: [58, 55] (total = 113)
+Caixa 18: [51, 51, 12] (total = 114)
+Caixa 19: [51, 50] (total = 101)
+Caixa 20: [50, 49, 20] (total = 119)
+Caixa 21: [47, 47, 25] (total = 119)
+Caixa 22: [46, 23] (total = 69)

@@ -4,21 +4,21 @@ Resultado esperado (ótimo): 26
 Taxa de afastamento (melhor solução): 1.0384615384615385
 Taxa de afastamento (média soluções): 1.0384615384615385
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 50
-Tempo de execução: 9.814934968948364
-Tempo médio de cada operação: 0.0981483793258667
+Tempo de execução: 5.144740343093872
+Tempo médio de cada operação: 0.10289398670196533
 Distribuição da melhor solução encontrada:
-Caixa 1: [40] (total = 40)
-Caixa 2: [38] (total = 38)
+Caixa 1: [40, 10] (total = 50)
+Caixa 2: [38, 11] (total = 49)
 Caixa 3: [38, 10] (total = 48)
 Caixa 4: [38, 10] (total = 48)
 Caixa 5: [37, 13] (total = 50)
 Caixa 6: [37, 13] (total = 50)
-Caixa 7: [36, 11] (total = 47)
+Caixa 7: [36] (total = 36)
 Caixa 8: [36] (total = 36)
-Caixa 9: [35, 10] (total = 45)
+Caixa 9: [35] (total = 35)
 Caixa 10: [35] (total = 35)
 Caixa 11: [35] (total = 35)
 Caixa 12: [33, 17] (total = 50)

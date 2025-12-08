@@ -3,32 +3,32 @@ Média do número de caixas obtido: 22.0
 Resultado esperado (ótimo): 22
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 1000
-Tempo de execução: 9.420804262161255
-Tempo médio de cada operação: 0.09420699119567871
+Tempo de execução: 4.762060880661011
+Tempo médio de cada operação: 0.09524059295654297
 Distribuição da melhor solução encontrada:
 Caixa 1: [793, 202] (total = 995)
 Caixa 2: [776, 192] (total = 968)
-Caixa 3: [181, 773] (total = 954)
-Caixa 4: [231, 767] (total = 998)
+Caixa 3: [773, 181] (total = 954)
+Caixa 4: [767, 231] (total = 998)
 Caixa 5: [750, 235] (total = 985)
 Caixa 6: [707, 280] (total = 987)
 Caixa 7: [694, 303] (total = 997)
-Caixa 8: [301, 687] (total = 988)
+Caixa 8: [687, 301] (total = 988)
 Caixa 9: [672, 327] (total = 999)
 Caixa 10: [670, 298] (total = 968)
 Caixa 11: [649, 297] (total = 946)
-Caixa 12: [279, 647] (total = 926)
+Caixa 12: [647, 279] (total = 926)
 Caixa 13: [640, 357] (total = 997)
-Caixa 14: [356, 635] (total = 991)
-Caixa 15: [256, 621] (total = 877)
-Caixa 16: [448, 543] (total = 991)
+Caixa 14: [635, 356] (total = 991)
+Caixa 15: [621, 256, 121] (total = 998)
+Caixa 16: [543, 448] (total = 991)
 Caixa 17: [534, 464] (total = 998)
-Caixa 18: [476, 519] (total = 995)
+Caixa 18: [519, 476] (total = 995)
 Caixa 19: [492, 474] (total = 966)
-Caixa 20: [435, 439, 105] (total = 979)
-Caixa 21: [428, 434, 121] (total = 983)
-Caixa 22: [171, 167, 164, 163, 125, 174] (total = 964)
+Caixa 20: [439, 435, 125] (total = 999)
+Caixa 21: [434, 428, 105] (total = 967)
+Caixa 22: [174, 171, 167, 164, 163] (total = 839)

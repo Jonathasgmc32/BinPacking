@@ -4,11 +4,11 @@ Resultado esperado (ótimo): 24
 Taxa de afastamento (melhor solução): 1.0416666666666667
 Taxa de afastamento (média soluções): 1.0416666666666667
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 125
-Tempo de execução: 9.324059247970581
-Tempo médio de cada operação: 0.09323943614959716
+Tempo de execução: 5.1050801277160645
+Tempo médio de cada operação: 0.10210094451904297
 Distribuição da melhor solução encontrada:
 Caixa 1: [86, 38] (total = 124)
 Caixa 2: [86, 35] (total = 121)
@@ -26,9 +26,9 @@ Caixa 13: [78, 46] (total = 124)
 Caixa 14: [77, 28] (total = 105)
 Caixa 15: [73, 52] (total = 125)
 Caixa 16: [73, 28] (total = 101)
-Caixa 17: [73, 25] (total = 98)
+Caixa 17: [73, 27, 25] (total = 125)
 Caixa 18: [72, 27] (total = 99)
-Caixa 19: [72, 27] (total = 99)
+Caixa 19: [72] (total = 72)
 Caixa 20: [69, 56] (total = 125)
 Caixa 21: [66, 59] (total = 125)
 Caixa 22: [65, 59] (total = 124)

@@ -3,18 +3,18 @@ Média do número de caixas obtido: 25.0
 Resultado esperado (ótimo): 25
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 50
-Tempo de execução: 13.16896104812622
-Tempo médio de cada operação: 0.13168847560882568
+Tempo de execução: 4.966897249221802
+Tempo médio de cada operação: 0.09933727264404296
 Distribuição da melhor solução encontrada:
-Caixa 1: [40] (total = 40)
+Caixa 1: [40, 10] (total = 50)
 Caixa 2: [40] (total = 40)
 Caixa 3: [39, 11] (total = 50)
 Caixa 4: [39, 11] (total = 50)
-Caixa 5: [39, 10] (total = 49)
+Caixa 5: [39] (total = 39)
 Caixa 6: [38, 12] (total = 50)
 Caixa 7: [38, 12] (total = 50)
 Caixa 8: [36, 14] (total = 50)

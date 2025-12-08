@@ -3,21 +3,21 @@ Média do número de caixas obtido: 21.0
 Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 150
-Tempo de execução: 8.219597339630127
-Tempo médio de cada operação: 0.0821948504447937
+Tempo de execução: 4.88229513168335
+Tempo médio de cada operação: 0.0976452350616455
 Distribuição da melhor solução encontrada:
 Caixa 1: [105, 45] (total = 150)
-Caixa 2: [101, 18] (total = 119)
+Caixa 2: [101, 49] (total = 150)
 Caixa 3: [99, 47] (total = 146)
 Caixa 4: [99, 47] (total = 146)
 Caixa 5: [98, 52] (total = 150)
 Caixa 6: [96, 46] (total = 142)
 Caixa 7: [94, 46] (total = 140)
-Caixa 8: [89, 49] (total = 138)
+Caixa 8: [89, 60] (total = 149)
 Caixa 9: [89, 41, 19] (total = 149)
 Caixa 10: [89, 39, 22] (total = 150)
 Caixa 11: [88, 62] (total = 150)
@@ -30,4 +30,4 @@ Caixa 17: [78, 72] (total = 150)
 Caixa 18: [76, 73] (total = 149)
 Caixa 19: [75, 73] (total = 148)
 Caixa 20: [38, 31, 25, 25, 21] (total = 140)
-Caixa 21: [18, 18, 18, 16, 60] (total = 130)
+Caixa 21: [18, 18, 18, 18, 16] (total = 88)

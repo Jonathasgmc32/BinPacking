@@ -3,31 +3,31 @@ Média do número de caixas obtido: 21.0
 Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 120
-Tempo de execução: 8.346064805984497
-Tempo médio de cada operação: 0.08345967769622803
+Tempo de execução: 5.118919610977173
+Tempo médio de cada operação: 0.10237761497497559
 Distribuição da melhor solução encontrada:
-Caixa 1: [35, 79] (total = 114)
+Caixa 1: [83, 35] (total = 118)
 Caixa 2: [83, 33] (total = 116)
-Caixa 3: [32, 82] (total = 114)
-Caixa 4: [80, 28] (total = 108)
-Caixa 5: [77, 43] (total = 120)
-Caixa 6: [44, 76] (total = 120)
-Caixa 7: [75, 42] (total = 117)
-Caixa 8: [74, 42] (total = 116)
-Caixa 9: [73, 42] (total = 115)
-Caixa 10: [73, 27] (total = 100)
-Caixa 11: [70, 49] (total = 119)
-Caixa 12: [68, 52] (total = 120)
-Caixa 13: [56, 64] (total = 120)
-Caixa 14: [62, 57] (total = 119)
+Caixa 3: [82, 32] (total = 114)
+Caixa 4: [80, 31] (total = 111)
+Caixa 5: [79, 28] (total = 107)
+Caixa 6: [77, 43] (total = 120)
+Caixa 7: [76, 44] (total = 120)
+Caixa 8: [75, 42] (total = 117)
+Caixa 9: [74, 42] (total = 116)
+Caixa 10: [73, 42] (total = 115)
+Caixa 11: [73, 27, 20] (total = 120)
+Caixa 12: [70, 49] (total = 119)
+Caixa 13: [68, 52] (total = 120)
+Caixa 14: [64, 56] (total = 120)
 Caixa 15: [62, 57] (total = 119)
-Caixa 16: [55, 60] (total = 115)
-Caixa 17: [52, 51, 16] (total = 119)
-Caixa 18: [51, 48, 21] (total = 120)
-Caixa 19: [26, 26, 25, 25, 16] (total = 118)
-Caixa 20: [24, 19, 14, 19, 31] (total = 107)
-Caixa 21: [83, 20] (total = 103)
+Caixa 16: [62, 57] (total = 119)
+Caixa 17: [60, 55] (total = 115)
+Caixa 18: [52, 51, 16] (total = 119)
+Caixa 19: [51, 48, 21] (total = 120)
+Caixa 20: [26, 26, 25, 25, 16] (total = 118)
+Caixa 21: [24, 19, 19, 14] (total = 76)

@@ -3,12 +3,12 @@ Média do número de caixas obtido: 22.0
 Resultado esperado (ótimo): 22
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 75
-Tempo de execução: 8.822943925857544
-Tempo médio de cada operação: 0.08822861671447754
+Tempo de execução: 4.727474927902222
+Tempo médio de cada operação: 0.09454881191253663
 Distribuição da melhor solução encontrada:
 Caixa 1: [52, 20] (total = 72)
 Caixa 2: [51, 24] (total = 75)

@@ -3,7 +3,7 @@ Resultado esperado (ótimo): 26
 Capacidade das caixas: 120
 
 Distribuição:
-Caixa 1: [96] (total = 96)
+Caixa 1: [96, 24] (total = 120)
 Caixa 2: [96] (total = 96)
 Caixa 3: [96] (total = 96)
 Caixa 4: [95] (total = 95)
@@ -25,7 +25,7 @@ Caixa 19: [74, 41] (total = 115)
 Caixa 20: [73, 40] (total = 113)
 Caixa 21: [72, 27] (total = 99)
 Caixa 22: [72, 26] (total = 98)
-Caixa 23: [70, 24] (total = 94)
+Caixa 23: [70] (total = 70)
 Caixa 24: [69] (total = 69)
 Caixa 25: [68, 52] (total = 120)
 Caixa 26: [65, 54] (total = 119)

@@ -24,15 +24,14 @@ def escolher_arquivo(num):
 
 
 def executar_algoritmo(caminho, nome):
-    caixas, otimo, cap, pesos, listas, saida = first_fit(caminho, nome)
-    caixas3, otimo3, cap3, pesos3, listas3, saida3 = best_fit(caminho, nome)
-    caixas2, otimo2, cap2, saida2, qtd_result = branch_and_bound(caminho, nome, listas, listas3)
+    caixas, otimo, cap, pesos, listas, saida = best_fit(caminho, nome)
+    saida2, caixas2, otimo2, cap2 = simulated_annealing(listas, caminho, nome)
     return
 
 
 
 def menu():
-    for i in range(28, 480):
+    for i in range(0, 480):
         caminho, nome = escolher_arquivo(i)
         if caminho:
             executar_algoritmo(caminho, nome)

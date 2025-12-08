@@ -6,6 +6,8 @@ def gerar_vizinho(solucao_atual, capacidade):
     bin_escolhida = vizinho[bin_escolhida_idx]
     vizinho.pop(bin_escolhida_idx)
     size_for = len(bin_escolhida)
+    idx_afetadas = []
+    idx_afetadas_orig = []
 
     for i in range(size_for):
         candidatas_add = []
@@ -16,13 +18,22 @@ def gerar_vizinho(solucao_atual, capacidade):
             idx_add = candidatas_add[random.randrange(len(candidatas_add))]
             vizinho[idx_add].append(bin_escolhida[i])
             bin_escolhida[i] = 0
+            idx_afetadas.append(idx_add)
     restantes = [item for item in bin_escolhida if item != 0]
     if len(restantes) > 0:
-        vizinho.append(restantes)
-    return vizinho
+        for i in range(len(idx_afetadas)):
+            if idx_afetadas[i] >= bin_escolhida_idx:
+                idx_afetadas[i] = idx_afetadas[i] + 1
+        vizinho.insert(bin_escolhida_idx, restantes)
+        idx_afetadas.append(bin_escolhida_idx)
+        idx_afetadas_orig = idx_afetadas
+    else:
+        for i in range(len(idx_afetadas)):
+            if idx_afetadas[i] >= bin_escolhida_idx:
+                idx_afetadas_orig.append(idx_afetadas[i] + 1)
+    return vizinho, idx_afetadas, idx_afetadas_orig
 
-def calcular_custo(bins, capacidade, qtd_caixas_heuris):
-    
+def calcular_custo(bins, capacidade, qtd_caixas_heuris, afetados):
     max_caixas = qtd_caixas_heuris
     pesoQC = 0.7
     pesoDesp = 0.3
@@ -32,14 +43,18 @@ def calcular_custo(bins, capacidade, qtd_caixas_heuris):
     
     desperdicio_total = 0
     
-    for bin_atual in bins:
-        espaco_utilizado = sum(bin_atual)
-        desperdicio = capacidade - espaco_utilizado
-        
-        desperdicio_total += desperdicio
-        
+    desps = []
+    for i, bin in enumerate(bins):
+        if i in afetados:
+            espaco_utilizado = sum(bin)
+            desperdicio = capacidade - espaco_utilizado
+            desps.append(desperdicio)
+    if len(desps) == 0:
+        melhor = 0
+    else:
+        melhor = min(desps)    
     custo_tamanho = pesoQC * (num_bins/max_caixas)
-    custo_desperdicio = pesoDesp * (desperdicio_total/capacMax)
+    custo_desperdicio = pesoDesp * (melhor/capacidade)
     return custo_tamanho + custo_desperdicio
 
 def simulated_annealing_multi(result_heuris, caminho_arquivo, nome_arquivo, T_inicial=10000, T_final=1, fator_resfriamento=0.999):
@@ -55,12 +70,11 @@ def simulated_annealing_multi(result_heuris, caminho_arquivo, nome_arquivo, T_in
     valor_otimo = math.ceil(sum(pesos_objetos) / size_caixas)
 
     solucao_atual = result_heuris
-    custo_atual = calcular_custo(solucao_atual, size_caixas, qtd_caixas_heuris)
     
     melhor_solucao = solucao_atual
-    melhor_custo = custo_atual
+    melhor_custo = calcular_custo(melhor_solucao, size_caixas, qtd_caixas_heuris, list(range(len(melhor_solucao))))
     melhor_solucao_global = solucao_atual
-    melhor_custo_global = custo_atual
+    melhor_custo_global = melhor_custo
     tempo_total = 0
     tempo_medio = 0
     solucoes_achadas = []
@@ -71,13 +85,13 @@ def simulated_annealing_multi(result_heuris, caminho_arquivo, nome_arquivo, T_in
         inicio_unico = time.time()
         T = T_inicial
         solucao_atual = result_heuris
-        custo_atual = calcular_custo(solucao_atual, size_caixas, qtd_caixas_heuris)
         melhor_solucao = solucao_atual
-        melhor_custo = custo_atual
+        melhor_custo = melhor_custo = calcular_custo(melhor_solucao, size_caixas, qtd_caixas_heuris, list(range(len(melhor_solucao))))
 
         while T > T_final:
-            vizinho = gerar_vizinho(solucao_atual, size_caixas)
-            custo_vizinho = calcular_custo(vizinho, size_caixas, qtd_caixas_heuris)
+            vizinho, idx_afetados, idx_afetados_orig = gerar_vizinho(solucao_atual, size_caixas)
+            custo_vizinho = calcular_custo(vizinho, size_caixas, qtd_caixas_heuris, idx_afetados)
+            custo_atual = calcular_custo(solucao_atual, size_caixas, qtd_caixas_heuris, idx_afetados_orig)
             
             delta_custo = custo_vizinho - custo_atual
             

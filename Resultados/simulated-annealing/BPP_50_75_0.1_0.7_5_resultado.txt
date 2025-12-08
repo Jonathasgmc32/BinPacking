@@ -4,7 +4,7 @@ Capacidade das caixas: 75
 
 Distribuição:
 Caixa 1: [50, 25] (total = 75)
-Caixa 2: [50] (total = 50)
+Caixa 2: [50, 24] (total = 74)
 Caixa 3: [50, 24] (total = 74)
 Caixa 4: [49, 26] (total = 75)
 Caixa 5: [48, 27] (total = 75)
@@ -22,4 +22,4 @@ Caixa 16: [22, 21, 21, 11] (total = 75)
 Caixa 17: [21, 21, 20, 12] (total = 74)
 Caixa 18: [19, 18, 17, 16] (total = 70)
 Caixa 19: [16, 16, 15, 12, 11] (total = 70)
-Caixa 20: [10, 9, 8, 24] (total = 51)
+Caixa 20: [10, 9, 8] (total = 27)

@@ -3,30 +3,30 @@ Média do número de caixas obtido: 20.0
 Resultado esperado (ótimo): 20
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 750
-Tempo de execução: 9.368103742599487
-Tempo médio de cada operação: 0.09367997646331787
+Tempo de execução: 5.334514617919922
+Tempo médio de cada operação: 0.10668939590454102
 Distribuição da melhor solução encontrada:
-Caixa 1: [76, 500, 101] (total = 677)
+Caixa 1: [500, 239] (total = 739)
 Caixa 2: [491, 257] (total = 748)
-Caixa 3: [237, 490] (total = 727)
-Caixa 4: [231, 490] (total = 721)
-Caixa 5: [224, 489] (total = 713)
-Caixa 6: [216, 466] (total = 682)
+Caixa 3: [490, 237] (total = 727)
+Caixa 4: [490, 231] (total = 721)
+Caixa 5: [489, 224] (total = 713)
+Caixa 6: [466, 216] (total = 682)
 Caixa 7: [457, 293] (total = 750)
-Caixa 8: [301, 444] (total = 745)
-Caixa 9: [307, 436] (total = 743)
-Caixa 10: [350, 396] (total = 746)
-Caixa 11: [357, 392] (total = 749)
-Caixa 12: [340, 390] (total = 730)
-Caixa 13: [325, 388] (total = 713)
+Caixa 8: [444, 301] (total = 745)
+Caixa 9: [436, 307] (total = 743)
+Caixa 10: [396, 350] (total = 746)
+Caixa 11: [392, 357] (total = 749)
+Caixa 12: [390, 340] (total = 730)
+Caixa 13: [388, 325] (total = 713)
 Caixa 14: [379, 320] (total = 699)
-Caixa 15: [373, 375] (total = 748)
-Caixa 16: [315, 290, 93] (total = 698)
-Caixa 17: [289, 194, 201] (total = 684)
-Caixa 18: [193, 173, 179, 140] (total = 685)
-Caixa 19: [158, 163, 164, 139, 82] (total = 706)
-Caixa 20: [107, 137, 178, 239] (total = 661)
+Caixa 15: [375, 373] (total = 748)
+Caixa 16: [315, 290, 140] (total = 745)
+Caixa 17: [289, 201, 194] (total = 684)
+Caixa 18: [193, 179, 178, 173] (total = 723)
+Caixa 19: [164, 163, 158, 139, 107] (total = 731)
+Caixa 20: [137, 101, 93, 82, 76] (total = 489)

@@ -4,31 +4,31 @@ Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0476190476190477
 Taxa de afastamento (média soluções): 1.0476190476190477
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 400
-Tempo de execução: 9.216565370559692
-Tempo médio de cada operação: 0.09216449737548828
+Tempo de execução: 5.616811513900757
+Tempo médio de cada operação: 0.11233553409576416
 Distribuição da melhor solução encontrada:
-Caixa 1: [280, 90] (total = 370)
-Caixa 2: [268, 127] (total = 395)
-Caixa 3: [127, 266] (total = 393)
-Caixa 4: [265, 102] (total = 367)
-Caixa 5: [145, 254] (total = 399)
-Caixa 6: [148, 249] (total = 397)
-Caixa 7: [242, 71, 63] (total = 376)
-Caixa 8: [156, 238] (total = 394)
-Caixa 9: [229, 162] (total = 391)
-Caixa 10: [232, 160] (total = 392)
-Caixa 11: [148, 231] (total = 379)
-Caixa 12: [147, 216] (total = 363)
-Caixa 13: [162, 181] (total = 343)
-Caixa 14: [204, 192] (total = 396)
-Caixa 15: [185, 179] (total = 364)
-Caixa 16: [143, 173, 49] (total = 365)
-Caixa 17: [141, 67, 142] (total = 350)
-Caixa 18: [77, 41, 84, 52, 117] (total = 371)
-Caixa 19: [121, 238] (total = 359)
-Caixa 20: [71, 265] (total = 336)
-Caixa 21: [275, 89] (total = 364)
-Caixa 22: [112, 274] (total = 386)
+Caixa 1: [280, 112] (total = 392)
+Caixa 2: [275, 121] (total = 396)
+Caixa 3: [274, 102] (total = 376)
+Caixa 4: [268, 127] (total = 395)
+Caixa 5: [266, 127] (total = 393)
+Caixa 6: [265, 90, 41] (total = 396)
+Caixa 7: [265, 89] (total = 354)
+Caixa 8: [254, 145] (total = 399)
+Caixa 9: [249, 148] (total = 397)
+Caixa 10: [242, 156] (total = 398)
+Caixa 11: [238, 162] (total = 400)
+Caixa 12: [238, 162] (total = 400)
+Caixa 13: [232, 160] (total = 392)
+Caixa 14: [231, 148] (total = 379)
+Caixa 15: [229, 147] (total = 376)
+Caixa 16: [216, 181] (total = 397)
+Caixa 17: [204, 192] (total = 396)
+Caixa 18: [185, 179] (total = 364)
+Caixa 19: [173, 143, 84] (total = 400)
+Caixa 20: [142, 141, 117] (total = 400)
+Caixa 21: [77, 71, 71, 67, 63, 49] (total = 398)
+Caixa 22: [52] (total = 52)

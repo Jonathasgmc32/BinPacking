@@ -3,33 +3,33 @@ Média do número de caixas obtido: 23.0
 Resultado esperado (ótimo): 23
 Taxa de afastamento (melhor solução): 1.0
 Taxa de afastamento (média soluções): 1.0
-Quantidade de ótimas (teóricas) encontradas: 100
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 750
-Tempo de execução: 9.58185625076294
-Tempo médio de cada operação: 0.09581740379333496
+Tempo de execução: 5.299746751785278
+Tempo médio de cada operação: 0.1059941005706787
 Distribuição da melhor solução encontrada:
 Caixa 1: [517, 217] (total = 734)
-Caixa 2: [183, 513] (total = 696)
-Caixa 3: [511, 172] (total = 683)
-Caixa 4: [245, 500] (total = 745)
+Caixa 2: [513, 183] (total = 696)
+Caixa 3: [511, 239] (total = 750)
+Caixa 4: [500, 245] (total = 745)
 Caixa 5: [485, 262] (total = 747)
-Caixa 6: [257, 484] (total = 741)
-Caixa 7: [251, 481] (total = 732)
-Caixa 8: [277, 464] (total = 741)
-Caixa 9: [276, 461] (total = 737)
-Caixa 10: [238, 456] (total = 694)
-Caixa 11: [239, 454] (total = 693)
-Caixa 12: [295, 441] (total = 736)
+Caixa 6: [484, 257] (total = 741)
+Caixa 7: [481, 251] (total = 732)
+Caixa 8: [464, 277] (total = 741)
+Caixa 9: [461, 276] (total = 737)
+Caixa 10: [456, 238] (total = 694)
+Caixa 11: [454, 295] (total = 749)
+Caixa 12: [441, 309] (total = 750)
 Caixa 13: [438, 301] (total = 739)
 Caixa 14: [428, 315] (total = 743)
-Caixa 15: [425, 146, 163] (total = 734)
+Caixa 15: [425, 172, 146] (total = 743)
 Caixa 16: [412, 332] (total = 744)
-Caixa 17: [326, 408] (total = 734)
+Caixa 17: [408, 326] (total = 734)
 Caixa 18: [404, 346] (total = 750)
-Caixa 19: [349, 400] (total = 749)
-Caixa 20: [166, 399, 129] (total = 694)
+Caixa 19: [400, 349] (total = 749)
+Caixa 20: [399, 166, 163] (total = 728)
 Caixa 21: [378, 362] (total = 740)
-Caixa 22: [159, 160, 352] (total = 671)
-Caixa 23: [309, 159, 142] (total = 610)
+Caixa 22: [352, 160, 159] (total = 671)
+Caixa 23: [159, 142, 129] (total = 430)

@@ -3,7 +3,7 @@ Resultado esperado (ótimo): 24
 Capacidade das caixas: 150
 
 Distribuição:
-Caixa 1: [120] (total = 120)
+Caixa 1: [120, 28] (total = 148)
 Caixa 2: [118, 32] (total = 150)
 Caixa 3: [116, 33] (total = 149)
 Caixa 4: [115, 35] (total = 150)
@@ -21,7 +21,7 @@ Caixa 15: [104, 46] (total = 150)
 Caixa 16: [95, 49] (total = 144)
 Caixa 17: [92, 48] (total = 140)
 Caixa 18: [90, 45] (total = 135)
-Caixa 19: [88, 21, 28] (total = 137)
+Caixa 19: [88, 21] (total = 109)
 Caixa 20: [80, 69] (total = 149)
 Caixa 21: [73, 72] (total = 145)
 Caixa 22: [71, 71] (total = 142)

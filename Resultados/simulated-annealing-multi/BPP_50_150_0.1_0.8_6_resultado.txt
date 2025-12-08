@@ -4,31 +4,31 @@ Resultado esperado (ótimo): 21
 Taxa de afastamento (melhor solução): 1.0476190476190477
 Taxa de afastamento (média soluções): 1.0476190476190477
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 150
-Tempo de execução: 9.191327571868896
-Tempo médio de cada operação: 0.09191200017929077
+Tempo de execução: 4.924198389053345
+Tempo médio de cada operação: 0.09848330974578857
 Distribuição da melhor solução encontrada:
-Caixa 1: [119, 20] (total = 139)
+Caixa 1: [119, 31] (total = 150)
 Caixa 2: [118, 32] (total = 150)
-Caixa 3: [116, 20] (total = 136)
+Caixa 3: [116, 33] (total = 149)
 Caixa 4: [116, 25] (total = 141)
 Caixa 5: [108, 41] (total = 149)
 Caixa 6: [108, 41] (total = 149)
-Caixa 7: [39, 107] (total = 146)
+Caixa 7: [107, 39] (total = 146)
 Caixa 8: [103, 37] (total = 140)
 Caixa 9: [103, 37] (total = 140)
 Caixa 10: [103, 36] (total = 139)
-Caixa 11: [99, 33] (total = 132)
-Caixa 12: [96, 35] (total = 131)
-Caixa 13: [55, 95] (total = 150)
+Caixa 11: [99, 48] (total = 147)
+Caixa 12: [96, 35, 19] (total = 150)
+Caixa 13: [95, 55] (total = 150)
 Caixa 14: [93, 57] (total = 150)
 Caixa 15: [88, 61] (total = 149)
 Caixa 16: [84, 64] (total = 148)
-Caixa 17: [69, 80] (total = 149)
-Caixa 18: [67, 78] (total = 145)
+Caixa 17: [80, 69] (total = 149)
+Caixa 18: [78, 67] (total = 145)
 Caixa 19: [77, 63] (total = 140)
 Caixa 20: [76, 61] (total = 137)
-Caixa 21: [22, 21, 21, 56] (total = 120)
-Caixa 22: [18, 17, 15, 31, 48, 19] (total = 148)
+Caixa 21: [56, 22, 21, 21, 20] (total = 140)
+Caixa 22: [20, 18, 17, 15] (total = 70)

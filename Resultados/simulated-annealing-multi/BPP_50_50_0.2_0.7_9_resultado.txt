@@ -4,34 +4,34 @@ Resultado esperado (ótimo): 24
 Taxa de afastamento (melhor solução): 1.0416666666666667
 Taxa de afastamento (média soluções): 1.0416666666666667
 Quantidade de ótimas (teóricas) encontradas: 0
-Quantidade de ótimas (heurística) encontradas: 100
-Quantidade encontrada do melhor resultado obtido: 100
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 50
-Tempo de execução: 12.961520671844482
-Tempo médio de cada operação: 0.12961374044418336
+Tempo de execução: 5.384214878082275
+Tempo médio de cada operação: 0.10768357276916504
 Distribuição da melhor solução encontrada:
 Caixa 1: [34, 16] (total = 50)
-Caixa 2: [33, 17] (total = 50)
-Caixa 3: [32, 18] (total = 50)
+Caixa 2: [34, 16] (total = 50)
+Caixa 3: [33, 17] (total = 50)
 Caixa 4: [32, 18] (total = 50)
-Caixa 5: [32, 16] (total = 48)
-Caixa 6: [32, 14] (total = 46)
-Caixa 7: [31, 14] (total = 45)
-Caixa 8: [30, 20] (total = 50)
-Caixa 9: [30, 14] (total = 44)
-Caixa 10: [12, 30] (total = 42)
-Caixa 11: [29, 11, 10] (total = 50)
-Caixa 12: [29, 11] (total = 40)
-Caixa 13: [29, 10] (total = 39)
-Caixa 14: [28, 14] (total = 42)
-Caixa 15: [28, 22] (total = 50)
-Caixa 16: [28, 16] (total = 44)
-Caixa 17: [27, 23] (total = 50)
-Caixa 18: [27, 23] (total = 50)
-Caixa 19: [26, 24] (total = 50)
-Caixa 20: [26, 24] (total = 50)
+Caixa 5: [32, 18] (total = 50)
+Caixa 6: [32, 16] (total = 48)
+Caixa 7: [32, 14] (total = 46)
+Caixa 8: [31, 14] (total = 45)
+Caixa 9: [31, 14] (total = 45)
+Caixa 10: [30, 20] (total = 50)
+Caixa 11: [30, 14] (total = 44)
+Caixa 12: [30, 12] (total = 42)
+Caixa 13: [29, 11, 10] (total = 50)
+Caixa 14: [29, 11, 10] (total = 50)
+Caixa 15: [29, 10] (total = 39)
+Caixa 16: [28, 22] (total = 50)
+Caixa 17: [28] (total = 28)
+Caixa 18: [28] (total = 28)
+Caixa 19: [27, 23] (total = 50)
+Caixa 20: [27, 23] (total = 50)
 Caixa 21: [26, 24] (total = 50)
-Caixa 22: [25, 25] (total = 50)
-Caixa 23: [25, 25] (total = 50)
-Caixa 24: [34, 10] (total = 44)
-Caixa 25: [31] (total = 31)
+Caixa 22: [26, 24] (total = 50)
+Caixa 23: [26, 24] (total = 50)
+Caixa 24: [25, 25] (total = 50)
+Caixa 25: [25, 25] (total = 50)

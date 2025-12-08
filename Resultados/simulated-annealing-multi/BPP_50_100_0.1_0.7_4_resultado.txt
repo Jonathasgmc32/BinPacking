@@ -1,32 +1,32 @@
 Melhor número de caixas obtido: 20
-Média do número de caixas obtido: 20.13
+Média do número de caixas obtido: 20.0
 Resultado esperado (ótimo): 20
 Taxa de afastamento (melhor solução): 1.0
-Taxa de afastamento (média soluções): 1.0065
-Quantidade de ótimas (teóricas) encontradas: 87
-Quantidade de ótimas (heurística) encontradas: 87
-Quantidade encontrada do melhor resultado obtido: 87
+Taxa de afastamento (média soluções): 1.0
+Quantidade de ótimas (teóricas) encontradas: 50
+Quantidade de ótimas (heurística) encontradas: 50
+Quantidade encontrada do melhor resultado obtido: 50
 Capacidade das caixas: 100
-Tempo de execução: 8.167727947235107
-Tempo médio de cada operação: 0.08167633056640625
+Tempo de execução: 4.646160364151001
+Tempo médio de cada operação: 0.09292259216308593
 Distribuição da melhor solução encontrada:
-Caixa 1: [70, 15] (total = 85)
-Caixa 2: [35, 65] (total = 100)
+Caixa 1: [70, 30] (total = 100)
+Caixa 2: [65, 35] (total = 100)
 Caixa 3: [62, 37] (total = 99)
 Caixa 4: [62, 37] (total = 99)
 Caixa 5: [61, 39] (total = 100)
 Caixa 6: [58, 42] (total = 100)
 Caixa 7: [55, 45] (total = 100)
-Caixa 8: [50, 50] (total = 100)
-Caixa 9: [47, 46] (total = 93)
-Caixa 10: [45, 44, 11] (total = 100)
-Caixa 11: [42, 41, 17] (total = 100)
-Caixa 12: [40, 19, 36] (total = 95)
-Caixa 13: [24, 49] (total = 73)
-Caixa 14: [34, 31, 28] (total = 93)
-Caixa 15: [26, 26, 20, 26] (total = 98)
-Caixa 16: [26, 24, 24, 20] (total = 94)
-Caixa 17: [16, 12, 30, 40] (total = 98)
-Caixa 18: [50, 47] (total = 97)
-Caixa 19: [41, 51] (total = 92)
-Caixa 20: [52, 47] (total = 99)
+Caixa 8: [52, 47] (total = 99)
+Caixa 9: [51, 49] (total = 100)
+Caixa 10: [50, 50] (total = 100)
+Caixa 11: [50, 47] (total = 97)
+Caixa 12: [47, 46] (total = 93)
+Caixa 13: [45, 44, 11] (total = 100)
+Caixa 14: [42, 41, 17] (total = 100)
+Caixa 15: [41, 40, 19] (total = 100)
+Caixa 16: [40, 36, 24] (total = 100)
+Caixa 17: [34, 31, 28] (total = 93)
+Caixa 18: [26, 26, 26, 20] (total = 98)
+Caixa 19: [26, 24, 24, 20] (total = 94)
+Caixa 20: [16, 15, 12] (total = 43)

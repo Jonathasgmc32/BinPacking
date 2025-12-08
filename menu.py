@@ -33,7 +33,7 @@ def executar_algoritmo(caminho, nome):
     print("3. Best Fit e First Fit")
     print("4. Branch and Bound")
     print("5. (NOVO) Simulated Annealing")
-    print("6. (NOVO) Simulated Annealing 100x")
+    print("6. (NOVO) Simulated Annealing 50x")
 
     opcao = input("Escolha: ").strip()
     if opcao not in {"1", "2", "3", "4", "5", "6"}:
@@ -73,7 +73,7 @@ def executar_algoritmo(caminho, nome):
         saida2, caixas2, otimo2, cap2, t1, t2 = simulated_annealing_multi(listas, caminho, nome)
         print(f"\n[Simulated Annealing] Resultado salvo em: {saida2}")
         print(f"Caixas usadas: {caixas2} | Ótimo: {otimo2} | Capacidade: {cap2}")
-        print(f"Tempo Total: {t2} | Tempo médio: {t1} | Quantidade de execuções: {100}")
+        print(f"Tempo Total: {t2} | Tempo médio: {t1} | Quantidade de execuções: {50}")
 
 
 
